@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Storyboard Director AI",
+  "description": "Professional tool for creating visually cohesive storyboards from full story text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
